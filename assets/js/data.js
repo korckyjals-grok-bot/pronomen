@@ -1,22 +1,22 @@
-/* Pronomen — generado por tools/build_pronomen_app.py desde tools/pronomen_data.py (no editar a mano). v1.0.0 */
+/* Pronomen — generado por tools/build_pronomen_app.py desde tools/pronomen_data.py (no editar a mano). v1.0.1 */
 window.PRON_DATA = {
-"VERSION": "1.0.0",
+"VERSION": "1.0.1",
 "CASE": {
 "N": {
 "de": "Nominativ",
-"q": "wer?",
+"q": "wer oder was?",
 "col": "#b8322a",
 "bg": "#fbe9e7",
 "dot": "🔴",
-"es": "¿quién?"
+"es": "¿quién o qué?"
 },
 "A": {
 "de": "Akkusativ",
-"q": "wen?",
+"q": "wen oder was?",
 "col": "#1d7a3e",
 "bg": "#e6f4ea",
 "dot": "🟢",
-"es": "¿a quién?"
+"es": "¿a quién o qué?"
 },
 "D": {
 "de": "Dativ",
@@ -275,24 +275,24 @@ window.PRON_DATA = {
 "PISTA": [
 {
 "c": "N",
-"de": "wer?",
-"words": "Wer spielt? → <b>Ich</b> spiele.",
-"say": "Wer spielt? Ich spiele.",
-"es": "¿Quién? La persona o la cosa que hace la acción. Casi siempre está al lado del verbo."
+"de": "wer oder was?",
+"words": "Wer spielt? → <b>Ich</b> spiele.<br>Was ist blau? → Der Pullover. <b>Er</b> ist blau.",
+"say": "Wer spielt? Ich spiele. Was ist blau? Der Pullover. Er ist blau.",
+"es": "¿Quién o qué? De quién o de qué se habla: quién hace algo («Ich spiele») o cómo es algo («Er ist blau»). Casi siempre está al lado del verbo."
 },
 {
 "c": "A",
-"de": "wen?",
-"words": "sehen · mögen · lieb haben · anrufen · besuchen · fragen · finden · hören · kennen · suchen · brauchen<br>für → für <b>dich</b>",
-"say": "Ich sehe dich. Das ist für dich.",
-"es": "¿A quién? Lo / la / me / te: te veo, te llamo, te visito. Después de «für» (para) también va Akkusativ."
+"de": "wen oder was?",
+"words": "sehen · mögen · lieb haben · anrufen · besuchen · fragen · finden · hören · kennen · suchen · brauchen · essen · lesen<br>für → für <b>dich</b><br>der Ball → Ich finde <b>ihn</b> nicht.",
+"say": "Ich sehe dich. Das ist für dich. Ich finde ihn nicht.",
+"es": "¿A quién o qué? Personas: te veo, te llamo, te visito. Cosas: no lo encuentro (la pelota), lo leo (el libro). Después de «für» (para) también va Akkusativ."
 },
 {
 "c": "D",
 "de": "wem?",
-"words": "helfen · danken · gefallen · gehören · schmecken · geben · zeigen · schenken · schreiben<br>mit · bei · von · zu → mit <b>dir</b><br>Wie geht es <b>dir</b>?",
-"say": "Ich helfe dir. Ich spiele mit dir. Wie geht es dir?",
-"es": "¿A quién le…? Le / les / me / te: te ayudo, me gusta, es mío. Después de «mit, bei, von, zu» siempre va Dativ. «Wie geht es …?» también."
+"words": "helfen · danken · gefallen · gehören · schmecken · geben · zeigen · schenken · schreiben<br>mit · bei · von · zu → mit <b>dir</b> · zu <b>mir</b><br>Wie geht es <b>dir</b>?",
+"say": "Ich helfe dir. Ich spiele mit dir. Kommst du zu mir? Wie geht es dir?",
+"es": "¿A quién le…? Le / les / me / te: te ayudo, me gusta, es mío. Después de «mit, bei, von, zu» siempre va Dativ («Kommst du zu mir?» = ¿vienes a mi casa?). «Wie geht es …?» también."
 }
 ],
 "SAETZE": [

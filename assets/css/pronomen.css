@@ -1,4 +1,4 @@
-/* Ich, du, wir – Pronomen v1.0.0 — mismo lenguaje visual que Mein Tag in der Stadt 1.1.x / der·die·das Orte */
+/* Ich, du, wir – Pronomen v1.0.1 — mismo lenguaje visual que Mein Tag in der Stadt 1.1.x / der·die·das Orte */
 *{box-sizing:border-box}
 body{margin:0;font-family:"Segoe UI",Arial,sans-serif;background:linear-gradient(160deg,#fff6d6,#d9f2ff);color:#1f2a44;min-height:100vh}
 .wrap{max-width:760px;margin:0 auto;padding:16px}
@@ -93,3 +93,13 @@ a.back{color:#2b8de2;font-weight:700;text-decoration:none}
 .say.sm{display:block;margin:4px 0 0 auto;min-width:40px;min-height:36px;font-size:1rem;padding:0 6px;border-radius:10px}
 .pc{display:flex;flex-direction:column}
 @media (max-width:520px){.ptab{grid-template-columns:44px repeat(3,minmax(0,1fr));gap:4px}.pc{padding:5px 5px 6px}.pc .pf{font-size:1.12rem}.pc .px{font-size:.86rem}.phd{font-size:.82rem;padding:6px 2px}.phd small{font-size:.72rem}.pp{font-size:1.05rem}.say.sm{min-width:32px;min-height:32px;font-size:.9rem}}
+/* Pronomen v1.0.1 (nota N8): tabla de Estudiar en móvil con letra ≥15 px; la persona va como fila completa y las 3 columnas ganan ancho */
+@media (max-width:520px){
+.ptab{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.ph0{display:none}
+.pp{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;align-items:baseline;justify-content:flex-start;gap:8px;padding:4px 10px;font-size:1.25rem;margin-top:4px}
+.pp small{font-size:15px}
+.phd{font-size:15px;padding:6px 3px}.phd small{font-size:15px;line-height:1.2}
+.pc{padding:6px 6px 6px;min-height:0;overflow-wrap:break-word}
+.pc .pf{font-size:1.3rem}.pc .ctx{font-size:15px}.pc .px{font-size:15px;line-height:1.3}.pc .es{font-size:15px}
+}

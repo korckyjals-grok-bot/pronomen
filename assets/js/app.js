@@ -1,4 +1,4 @@
-/* Ich, du, wir – Pronomen — interfaz. v1.0.0 (Estudiar · Practicar · Desafío 60 s · Desafío sin tiempo; mismas reglas que las demás apps de alemán) */
+/* Ich, du, wir – Pronomen — interfaz. v1.0.1 (v1.0.1: wer/wen oder was?, letra de la tabla en móvil) (Estudiar · Practicar · Desafío 60 s · Desafío sin tiempo; mismas reglas que las demás apps de alemán) */
 (function () {
   'use strict';
   var D = window.PRON_DATA, B = window.PRON_BANK, E = window.PRON_ENGINE, SP = window.RelatoSpeech;
@@ -35,7 +35,7 @@
 
   /* ---------------- ESTUDIAR ---------------- */
   var STABS = [['tabla', '📋 Tabelle'], ['pista', '🧭 wer? wen? wem?'], ['saetze', '💬 Sätze'], ['ersiees', '🐶 er · sie · es']];
-  var TITLES = { tabla: '📋 Die Tabelle', pista: '🧭 wer? · wen? · wem?', saetze: '💬 Wichtige Sätze', ersiees: '🐶 er · sie · es' };
+  var TITLES = { tabla: '📋 Die Tabelle', pista: '🧭 wer oder was? · wen oder was? · wem?', saetze: '💬 Wichtige Sätze', ersiees: '🐶 er · sie · es' };
   var stTab = 'tabla', stHelp = false;
   function hl(sent, word, col) {
     var re = new RegExp('(^|[^\\p{L}])(' + '[' + word[0].toLowerCase() + word[0].toUpperCase() + ']' + word.slice(1) + ')(?![\\p{L}])', 'u');
